@@ -23,7 +23,6 @@ if (year) year.textContent = new Date().getFullYear();
 const enquiryForm = document.getElementById('enquiryForm');
 const formNote = document.getElementById('formNote');
 
-<<<<<<< HEAD
 // Fabric cards open a detail panel. The enquiry button carries the selected
 // fabric into the existing enquiry form.
 const fabricDialog = document.getElementById('fabricDialog');
@@ -100,8 +99,6 @@ if (fabricEnquireButton) {
 }
 
 
-=======
->>>>>>> 00bf678fe7168e3742b227055d3173b33a5c1996
 if (enquiryForm) {
   enquiryForm.addEventListener('submit', (event) => {
     event.preventDefault();
@@ -117,12 +114,8 @@ if (enquiryForm) {
     const specifications = formData.get('specifications') || 'Not provided';
     const message = formData.get('message') || 'Not provided';
 
-<<<<<<< HEAD
     const selectedFabricMatch = String(specifications).match(/Selected fabric: ([^\n]+)/i);
     const subject = `Website enquiry - ${enquiryType}${selectedFabricMatch ? ` - ${selectedFabricMatch[1]}` : ''}`;
-=======
-    const subject = `Website enquiry - ${enquiryType}`;
->>>>>>> 00bf678fe7168e3742b227055d3173b33a5c1996
     const body = [
       'Hello Baldwa Group,',
       '',
