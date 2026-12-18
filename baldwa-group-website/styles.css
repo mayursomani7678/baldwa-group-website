@@ -343,6 +343,7 @@ h1 em, h2 em { color: var(--gold-light); font-weight: 500; }
 
 .image-disclaimer, .capability-photo-note { margin: 14px 0 0; color: #78838a; font-size: 10px; line-height: 1.7; }
 .capability-photo-note { color: #bdc8ce; }
+<<<<<<< HEAD
 
 
 /* Fabric detail dialog */
@@ -364,3 +365,5 @@ h1 em, h2 em { color: var(--gold-light); font-weight: 500; }
 .fabric-dialog__content .fabric-dialog__note { font-size: 10px; }
 .fabric-dialog__close { position: absolute; top: 10px; right: 12px; z-index: 2; width: 36px; height: 36px; border: 0; border-radius: 50%; background: rgba(255,255,255,.94); color: var(--navy); font-size: 27px; cursor: pointer; }
 @media (max-width: 620px) { .fabric-dialog[open] { display: block; overflow-y: auto; } .fabric-dialog__image, .fabric-dialog__image img { min-height: 190px; height: 190px; } .fabric-dialog__content { padding: 25px 22px 24px; } .fabric-dialog__content h3 { font-size: 29px; } }
+=======
+>>>>>>> 00bf678fe7168e3742b227055d3173b33a5c1996
